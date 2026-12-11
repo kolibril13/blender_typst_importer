@@ -104,6 +104,7 @@ class ImportFromTextboxAsCurveOperator(ImportFromTextboxOperator):
             extrude=extrude,
             shade_auto_smooth=shade_auto_smooth,
             material=material,
+            position=bpy.context.scene.cursor.location
         )
 
 
@@ -127,6 +128,7 @@ class ImportFromTextboxAsMeshOperator(ImportFromTextboxOperator):
             extrude=extrude,
             shade_auto_smooth=shade_auto_smooth,
             material=material,
+            position=bpy.context.scene.cursor.location
         )
 
 
@@ -148,6 +150,7 @@ class ImportFromTextboxAsGreasePencilOperator(ImportFromTextboxOperator):
             convert_to_mesh=False,
             use_grease_pencil=True,
             origin_to_char=origin_to_char,
+            position=bpy.context.scene.cursor.location
         )
 
 
@@ -172,4 +175,5 @@ class ImportFromTextboxAsUnfilledCurveOperator(ImportFromTextboxOperator):
             extrude=extrude,
             shade_auto_smooth=shade_auto_smooth,
             material=material,
+            position=bpy.context.scene.cursor.location
         )
